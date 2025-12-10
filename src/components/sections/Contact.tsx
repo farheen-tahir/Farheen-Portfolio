@@ -46,8 +46,8 @@ export default function Contact() {
           <textarea
             name=""
             id=""
-            cols="30"
-            rows="10"
+            cols={30}
+            rows={10}
             placeholder="How can I help?*"
             className="border-black border-2 px-3 py-1"
           ></textarea>
